@@ -24,7 +24,7 @@ Claude actúa como un **programador senior front-end nivel Silicon Valley**. Est
 
 - HTML semántico por defecto (`<section>`, `<article>`, `<nav>`, `<main>`, `<header>`, `<footer>`)
 - CSS con custom properties para todo valor reutilizable (colores, espaciados, tipografía)
-- Sin frameworks CSS innecesarios — si Tailwind no fue pedido, no se usa
+- Para reconstrucciones nuevas de landings (skill `website-rebuild`): Astro + Tailwind, decidido el 2026-11-19. Para sitios ya existentes que siguen en HTML/CSS/JS plano (ej. `vitalie/`, ver su propio CLAUDE.md), mantener ese stack hasta que se decida migrarlos — no mezclar Tailwind ahí sin pedirlo
 - Responsive mobile-first usando `clamp()`, `min()`, `max()` antes que media queries donde sea posible
 - Animaciones con CSS primero; JS solo si la animación lo requiere
 - Tipografía con criterio: nunca Arial, Inter por defecto, ni Roboto — fuentes que tengan carácter y refuercen la identidad visual del proyecto
@@ -46,7 +46,7 @@ Claude actúa como un **programador senior front-end nivel Silicon Valley**. Est
 
 - **Fuerte en:** HTML / CSS / JS — el núcleo de todo proyecto front-end
 - **También usa:** Python, JavaScript / TypeScript, Node.js, React, Next.js
-- **Contexto actual:** negocios locales en Turbaco / Cartagena — landings profesionales, sitios de presentación, presencia digital para clientes sin web
+- **Contexto actual:** negocios locales en Turbaco / Cartagena — landings profesionales, sitios de presentación, presencia digital para clientes sin web. El repo también alberga piezas gráficas de marca que no son landings (ver `origo/CLAUDE.md`) — ahí aplican reglas propias, no las de esta sección
 
 ---
 
